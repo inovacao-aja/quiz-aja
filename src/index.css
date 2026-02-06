@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-bg-primary: #000000;
+  --color-bg-card: #111111;
+  --color-bg-elevated: #1A1A1A;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #999999;
+  --color-text-tertiary: #666666;
+  --color-border-default: #222222;
+  --color-border-input: #333333;
+  --color-governante: #F59E0B;
+  --color-cuidadora: #EF4444;
+  --color-amante: #8B5CF6;
+  --color-ativo: #22C55E;
+  --color-funcional: #F59E0B;
+  --color-reprimido: #EF4444;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #FFFFFF;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
+}
+
+/* Focus visible ring for keyboard nav */
+:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 2px;
+}
+
+/* Quiz option */
+.quiz-option {
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.quiz-option:hover:not([aria-checked="true"]) {
+  border-color: #444444 !important;
+}
+
+/* Back button */
+.back-btn {
+  transition: color 0.15s;
+}
+.back-btn:hover {
+  color: #FFFFFF;
+}
+.back-btn:hover svg path {
+  stroke: #FFFFFF;
+}
